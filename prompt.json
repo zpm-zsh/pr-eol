@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-eol",
+  "name": "End of line mark",
+  "description": "Symbol shown by zsh when the previous output did not end with a newline.",
+  "target": "PROMPT_EOL_MARK",
+  "variable": "pr_eol",
+  "async": true,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors"
+    ]
+  },
+  "settings": {
+    "PR_EOL_SYMBOL": {
+      "type": "string",
+      "default": "⏎",
+      "description": "Symbol shown at the end of a line that had no trailing newline."
+    }
+  },
+  "variants": [
+    {
+      "id": "default",
+      "description": "Blue bold end of line symbol.",
+      "sample": [
+        {
+          "text": "{PR_EOL_SYMBOL}",
+          "style": [
+            "blue",
+            "bold"
+          ]
+        }
+      ]
+    }
+  ]
+}
