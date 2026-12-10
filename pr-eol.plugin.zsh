@@ -12,7 +12,7 @@ fi
 typeset -g pr_eol=''
 
 function _pr_eol() {
-  pr_eol="%{${c[reset]}${c[blue]}${c[bold]}%}${PR_EOL_SYMBOL}%{${c[reset]}%}"
+  pr_eol="%{${c[reset]}${c[blue]}${c[bold]}%}${PR_EOL_SYMBOL//\%/%%}%{${c[reset]}%}"
 }
 
 autoload -Uz add-zsh-hook
