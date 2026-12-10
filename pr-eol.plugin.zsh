@@ -3,6 +3,10 @@
 0="${${ZERO:-${0:#$ZSH_ARGZERO}}:-${(%):-%N}}"
 0="${${(M)0:#/*}:-$PWD/$0}"
 
+if (( $+functions[zpm] )); then
+  zpm load zpm-zsh/colors
+fi
+
 : ${PR_EOL_SYMBOL:='⏎'}
 
 typeset -g pr_eol=''
